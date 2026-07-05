@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sarra Ben Amara | Teacher Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --cream:#fff8f1;
+      --paper:#fffdf9;
+      --green:#203d36;
+      --sage:#7f9b82;
+      --terracotta:#c96d56;
+      --peach:#f3dfd2;
+      --ink:#17211f;
+      --muted:#65726c;
+      --line:#ead8cb;
+      --shadow:0 18px 45px rgba(32,61,54,.11);
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,system-ui,sans-serif;background:linear-gradient(120deg,var(--paper),var(--cream));color:var(--ink);overflow-x:hidden}
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%;display:block}
+    .container{width:min(1160px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:50;background:rgba(255,253,249,.9);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:2rem}
+    .logo{font-family:Parisienne,cursive;font-size:2.15rem;color:var(--terracotta);white-space:nowrap}
+    .menu{display:flex;gap:1.65rem;align-items:center;font-weight:700;font-size:.94rem}
+    .menu a{position:relative;padding:.35rem 0}
+    .menu a::after{content:"";position:absolute;left:0;bottom:-.25rem;width:0;height:2px;background:var(--terracotta);transition:.3s}
+    .menu a:hover::after,.menu a.active::after{width:100%}
+    .mobile-toggle{display:none;border:1px solid var(--line);background:white;border-radius:999px;padding:.65rem .9rem;font-weight:700;color:var(--green);cursor:pointer}
+    .mobile-toggle span{font-size:1.05rem}
+    .menu-backdrop{display:none}
+
+    section{padding:5.5rem 0}
+    .page{display:none}
+    .page.active{display:block}
+    .hero{min-height:calc(100vh - 82px);display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:3rem;padding:4rem 0 3rem}
+    .hello{font-family:Parisienne,cursive;font-size:2.3rem;color:var(--sage);margin-bottom:.6rem}
+    h1{font-family:Cormorant Garamond,serif;font-size:clamp(4rem,8vw,7.5rem);line-height:.83;letter-spacing:-.05em;color:var(--green);margin-bottom:1.5rem}
+    h1 span{color:var(--terracotta);display:block}
+    .subtitle{font-size:1.18rem;line-height:1.65;font-weight:500;margin-bottom:1rem;max-width:500px}
+    .small-line{width:95px;height:1px;background:var(--terracotta);position:relative;margin:1.4rem 0}
+    .small-line::after{content:"";position:absolute;right:-8px;top:-3px;width:7px;height:7px;background:var(--terracotta);border-radius:50%}
+    .tagline{font-size:1.2rem;line-height:1.7;color:var(--green);font-style:italic;max-width:460px;margin-bottom:2.1rem}
+    .buttons{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:2rem}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:1rem 1.45rem;border-radius:8px;font-weight:800;border:1.5px solid var(--terracotta);transition:.25s;cursor:pointer}
+    .btn.primary{background:var(--terracotta);color:white;box-shadow:0 12px 25px rgba(201,109,86,.22)}
+    .btn.secondary{background:transparent;color:var(--green);border-color:var(--sage)}
+    .btn:hover{transform:translateY(-3px)}
+    .social-title{font-weight:800;margin-bottom:.75rem}
+    .socials{display:flex;gap:.8rem}
+    .socials a{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:white;font-weight:900;font-size:.88rem}
+
+    .hero-art{position:relative;display:flex;justify-content:center;align-items:center;min-height:680px}
+    .portrait-brush{width:min(620px,100%);height:720px;position:relative;filter:drop-shadow(0 28px 45px rgba(32,61,54,.18));isolation:isolate}
+    .portrait-brush::before{content:"";position:absolute;inset:-20px;background:linear-gradient(120deg,rgba(201,109,86,.12),rgba(127,155,130,.1));border-radius:50%;filter:blur(30px);z-index:-1}
+    .brush-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 12%;transition:opacity .65s ease, transform .65s ease;
+      -webkit-mask-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 820"><path fill="black" d="M87 78C170 34 288 23 405 40c92 14 188 49 222 118 29 59 7 123 30 180 28 68 75 130 44 206-29 72-117 100-189 126-92 34-185 82-279 48C130 681 54 587 43 478 33 374 2 271 50 178 61 156 70 96 87 78Z"/><path fill="black" d="M25 246c118-44 234-79 371-83 125-3 214 18 279 48-47-55-159-97-298-107C229 93 98 126 25 246Z"/><path fill="black" d="M60 710c134-17 251-9 394-47 102-27 186-62 235-127-18 83-111 158-244 190-148 35-276 24-385-16Z"/></svg>');
+      mask-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 820"><path fill="black" d="M87 78C170 34 288 23 405 40c92 14 188 49 222 118 29 59 7 123 30 180 28 68 75 130 44 206-29 72-117 100-189 126-92 34-185 82-279 48C130 681 54 587 43 478 33 374 2 271 50 178 61 156 70 96 87 78Z"/><path fill="black" d="M25 246c118-44 234-79 371-83 125-3 214 18 279 48-47-55-159-97-298-107C229 93 98 126 25 246Z"/><path fill="black" d="M60 710c134-17 251-9 394-47 102-27 186-62 235-127-18 83-111 158-244 190-148 35-276 24-385-16Z"/></svg>');
+      -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:100% 100%;mask-size:100% 100%;}
+    .persona-img{opacity:0}.portrait-brush:hover .real-img{opacity:0;transform:scale(1.02)}.portrait-brush:hover .persona-img{opacity:1;transform:scale(1.02)}
+
+    .section-title{text-align:center;margin-bottom:2.6rem}
+    .section-title h2{font-family:Cormorant Garamond,serif;font-size:3rem;color:var(--green);letter-spacing:-.03em}
+    .flourish{display:flex;align-items:center;justify-content:center;gap:1rem;color:var(--terracotta);margin-top:.6rem}.flourish::before,.flourish::after{content:"";width:70px;height:1px;background:var(--terracotta);opacity:.55}
+    .world-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+    .world-card{background:rgba(255,255,255,.76);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:1.6rem;display:grid;grid-template-columns:48% 1fr;gap:1.5rem;align-items:center;min-height:315px;transition:.28s}
+    .world-card:hover{transform:translateY(-6px);box-shadow:0 24px 52px rgba(32,61,54,.15)}
+    .card-img{height:250px;width:100%;object-fit:cover;
+      -webkit-mask-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 360"><path fill="black" d="M36 67C103 16 204 26 279 34c64 7 143-8 180 45 33 47-4 105 7 162 10 50 43 83 12 116-40 42-122 8-181 17-81 12-149 25-216-12C17 326-4 245 17 171c11-39-11-78 19-104Z"/><path fill="black" d="M0 117c95-33 192-53 312-41 78 8 139 30 185 61-91-22-196-37-293-18C123 135 49 159 0 117Z"/><path fill="black" d="M39 338c99-9 198-5 309-36 60-17 111-39 152-70-20 67-89 116-191 133-112 19-205 8-270-27Z"/></svg>');
+      mask-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 360"><path fill="black" d="M36 67C103 16 204 26 279 34c64 7 143-8 180 45 33 47-4 105 7 162 10 50 43 83 12 116-40 42-122 8-181 17-81 12-149 25-216-12C17 326-4 245 17 171c11-39-11-78 19-104Z"/><path fill="black" d="M0 117c95-33 192-53 312-41 78 8 139 30 185 61-91-22-196-37-293-18C123 135 49 159 0 117Z"/><path fill="black" d="M39 338c99-9 198-5 309-36 60-17 111-39 152-70-20 67-89 116-191 133-112 19-205 8-270-27Z"/></svg>');
+      -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:100% 100%;mask-size:100% 100%;}
+    .icon{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--peach);color:var(--terracotta);font-size:1.7rem;margin-bottom:1rem}
+    .world-card h3{font-family:Cormorant Garamond,serif;color:var(--green);font-size:2.25rem;line-height:1;margin-bottom:.8rem}
+    .accent-line{width:54px;height:2px;background:var(--terracotta);margin-bottom:1rem}.world-card p{color:var(--ink);line-height:1.65;font-size:.97rem;margin-bottom:1.1rem}.enter{font-weight:800;display:inline-flex;gap:.7rem;align-items:center;color:var(--green)}
+    .content-section{background:var(--paper);border-top:1px solid var(--line)}
+    .page-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}.info-card{background:white;border:1px solid var(--line);border-radius:14px;padding:1.55rem;box-shadow:var(--shadow)}.info-card h3{font-family:Cormorant Garamond,serif;font-size:1.7rem;color:var(--green);margin-bottom:.8rem}.info-card p{line-height:1.65;color:var(--muted)}
+    .values{margin:2rem auto 0;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}.value{background:rgba(255,255,255,.8);padding:1.4rem;text-align:center}.value b{display:block;color:var(--green);margin:.4rem 0}.value span{font-size:2rem;color:var(--terracotta)}.value p{font-size:.9rem;color:var(--muted);line-height:1.45}
+    footer{background:var(--green);color:white;margin-top:4rem;position:relative}footer::before{content:"";position:absolute;top:-18px;left:0;right:0;height:38px;background:var(--green);clip-path:polygon(0 60%,8% 35%,16% 60%,26% 30%,36% 55%,48% 25%,60% 58%,72% 32%,84% 62%,100% 35%,100% 100%,0 100%)}.footer-grid{padding:4rem 0 2.2rem;display:grid;grid-template-columns:1fr 1fr 1fr;gap:2rem;align-items:center}.footer-logo{font-family:Parisienne,cursive;font-size:2.2rem;color:#f2b6a5}.quote{text-align:center;line-height:1.65}.copyright{text-align:right;font-size:.9rem;color:rgba(255,255,255,.85)}
+
+    .detail-page{background:linear-gradient(180deg,rgba(255,255,255,.62),rgba(255,248,241,.85));border-top:1px solid var(--line)}
+    .detail-hero{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;margin-bottom:2rem}
+    .kicker{font-weight:900;text-transform:uppercase;letter-spacing:.14em;color:var(--terracotta);font-size:.78rem;margin-bottom:.75rem}
+    .detail-title{font-family:Cormorant Garamond,serif;font-size:clamp(3rem,5vw,5.2rem);line-height:.95;color:var(--green);letter-spacing:-.04em;margin-bottom:1rem}
+    .detail-copy{font-size:1.05rem;line-height:1.85;color:var(--ink);max-width:760px}
+    .hero-photo{height:430px;width:100%;object-fit:cover;filter:drop-shadow(0 18px 35px rgba(32,61,54,.14));
+      -webkit-mask-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520"><path fill="black" d="M64 95C162 23 302 38 403 43c92 5 209 2 259 80 46 72-14 148 4 230 12 57 54 100 9 139-55 48-158 3-235 12-112 14-201 33-292-14C54 441 15 329 39 225c12-51-15-96 25-130Z"/><path fill="black" d="M0 170c135-49 275-82 445-64 112 12 201 45 270 92-130-35-274-58-412-29C188 193 71 231 0 170Z"/><path fill="black" d="M58 485c140-16 282-8 441-54 86-25 158-58 218-105-27 93-126 160-272 185-160 27-293 11-387-26Z"/></svg>');
+      mask-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520"><path fill="black" d="M64 95C162 23 302 38 403 43c92 5 209 2 259 80 46 72-14 148 4 230 12 57 54 100 9 139-55 48-158 3-235 12-112 14-201 33-292-14C54 441 15 329 39 225c12-51-15-96 25-130Z"/><path fill="black" d="M0 170c135-49 275-82 445-64 112 12 201 45 270 92-130-35-274-58-412-29C188 193 71 231 0 170Z"/><path fill="black" d="M58 485c140-16 282-8 441-54 86-25 158-58 218-105-27 93-126 160-272 185-160 27-293 11-387-26Z"/></svg>');
+      -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:100% 100%;mask-size:100% 100%;}
+    .feature-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:2rem 0 2.5rem}
+    .feature-pill{background:white;border:1px solid var(--line);border-radius:14px;padding:1.2rem;box-shadow:var(--shadow)}
+    .feature-pill b{font-family:Cormorant Garamond,serif;font-size:1.55rem;color:var(--green);display:block;margin-bottom:.45rem}.feature-pill p{color:var(--muted);line-height:1.6;font-size:.95rem}
+    .pdf-frame{width:100%;height:640px;border:0;border-radius:16px;box-shadow:var(--shadow);background:white;border:1px solid var(--line)}
+    .block-title{font-family:Cormorant Garamond,serif;font-size:2.6rem;color:var(--green);letter-spacing:-.03em;margin:3.3rem 0 1rem}.block-intro{line-height:1.75;color:var(--muted);max-width:880px;margin-bottom:1.6rem}
+    .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}.gallery-card{background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}.gallery-card img{height:210px;width:100%;object-fit:cover}.gallery-card p{padding:1rem;line-height:1.55;color:var(--muted);font-size:.94rem}
+    .projects-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}.project-card{background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);transition:.25s}.project-card:hover{transform:translateY(-5px)}.project-card img{height:190px;width:100%;object-fit:cover}.project-card div{padding:1.05rem}.project-card h3{font-family:Cormorant Garamond,serif;font-size:1.55rem;color:var(--green);line-height:1.05;margin-bottom:.35rem}.project-card .year{font-weight:900;color:var(--terracotta);font-size:.82rem;margin-bottom:.65rem}.project-card p{color:var(--muted);line-height:1.55;font-size:.92rem}
+    .note-box{margin-top:1.7rem;background:rgba(127,155,130,.11);border:1px solid rgba(127,155,130,.35);border-radius:14px;padding:1.35rem;line-height:1.7;color:var(--green)}
+
+
+    .science-banner{position:relative;min-height:520px;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);display:grid;align-items:end;background:#111;margin-bottom:2.5rem}
+    .science-banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.72}
+    .science-banner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(32,61,54,.82),rgba(32,61,54,.34),rgba(32,61,54,.08))}
+    .science-banner-content{position:relative;z-index:2;color:white;padding:3rem;max-width:760px}
+    .science-banner-content h2{font-family:Cormorant Garamond,serif;font-size:clamp(3.4rem,7vw,6.3rem);line-height:.9;letter-spacing:-.04em;margin-bottom:1rem}
+    .science-banner-content p{font-size:1.12rem;line-height:1.8;color:rgba(255,255,255,.92)}
+    .philosophy-card{background:white;border:1px solid var(--line);border-radius:18px;padding:2rem;box-shadow:var(--shadow);margin-bottom:2.5rem}
+    .philosophy-card h3{font-family:Cormorant Garamond,serif;font-size:2.5rem;color:var(--green);margin-bottom:1rem;letter-spacing:-.03em}
+    .philosophy-card p{line-height:1.85;color:var(--ink);font-size:1.04rem;margin-bottom:1rem}
+    .panorama{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.35rem .1rem 1.1rem;margin-bottom:1rem}
+    .panorama::-webkit-scrollbar{height:10px}.panorama::-webkit-scrollbar-thumb{background:var(--peach);border-radius:999px}.panorama::-webkit-scrollbar-track{background:rgba(234,216,203,.45);border-radius:999px}
+    .pano-card{min-width:min(640px,82vw);height:360px;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);scroll-snap-align:start;background:white}
+    .pano-card img{width:100%;height:100%;object-fit:cover}
+    .lesson-showcase{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.35rem .1rem 1.1rem;margin-bottom:1rem}
+    .lesson-showcase::-webkit-scrollbar{height:10px}.lesson-showcase::-webkit-scrollbar-thumb{background:var(--peach);border-radius:999px}.lesson-showcase::-webkit-scrollbar-track{background:rgba(234,216,203,.45);border-radius:999px}
+    .lesson-shot{min-width:min(580px,82vw);background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);scroll-snap-align:start}
+    .lesson-shot img{width:100%;height:390px;object-fit:cover;object-position:top center}
+    .lesson-shot p{padding:1rem;color:var(--muted);line-height:1.55;font-size:.94rem}
+    .science-quote{margin-top:3rem;background:rgba(32,61,54,.95);color:white;border-radius:18px;padding:2rem;text-align:center;box-shadow:var(--shadow);font-family:Cormorant Garamond,serif;font-size:2rem;line-height:1.25}
+    .science-quote span{display:block;margin-top:.7rem;color:#f2b6a5;font-family:Inter,sans-serif;font-size:1rem;font-weight:700}
+
+
+    .embed-frame{width:100%;height:680px;border:0;border-radius:16px;box-shadow:var(--shadow);background:white;border:1px solid var(--line);margin-bottom:1.2rem}
+    .video-frame{width:100%;aspect-ratio:16/9;border:0;border-radius:16px;box-shadow:var(--shadow);background:white;border:1px solid var(--line);margin-bottom:1.2rem}
+    .resource-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1rem 0 2rem}
+    .resource-card{display:block;background:white;border:1px solid var(--line);border-radius:16px;padding:1.25rem;box-shadow:var(--shadow);transition:.25s}
+    .resource-card:hover{transform:translateY(-5px)}
+    .resource-card h3{font-family:Cormorant Garamond,serif;font-size:1.65rem;color:var(--green);margin-bottom:.45rem;line-height:1.05}
+    .resource-card p{color:var(--muted);line-height:1.55;font-size:.94rem;margin-bottom:.8rem}
+    .resource-card span{font-weight:900;color:var(--terracotta)}
+    .split-feature{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;align-items:start;margin:1rem 0 2rem}
+
+    .student-library{margin:1.2rem 0 2.5rem;background:rgba(255,255,255,.72);border:1px solid var(--line);border-radius:22px;padding:1.4rem;box-shadow:var(--shadow)}
+    .library-intro{display:grid;grid-template-columns:.95fr 1.05fr;gap:1.5rem;align-items:center;margin-bottom:1.3rem}
+    .library-label{font-weight:900;text-transform:uppercase;letter-spacing:.14em;color:var(--terracotta);font-size:.78rem;margin-bottom:.55rem}
+    .library-title{font-family:Cormorant Garamond,serif;font-size:2.6rem;line-height:.95;color:var(--green);letter-spacing:-.03em;margin-bottom:.8rem}
+    .library-intro p{color:var(--muted);line-height:1.75}
+    .bookshelf{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:1rem 0 1.5rem}
+    .book-tab{border:1px solid var(--line);background:linear-gradient(180deg,#fff,#fff8f1);border-radius:16px;padding:1.1rem;min-height:160px;text-align:left;cursor:pointer;box-shadow:0 10px 26px rgba(32,61,54,.07);transition:.25s;position:relative;overflow:hidden;color:var(--ink)}
+    .book-tab::before{content:"";position:absolute;left:0;top:0;bottom:0;width:9px;background:var(--terracotta);opacity:.72}.book-tab::after{content:"";position:absolute;left:18px;right:18px;bottom:14px;height:2px;background:rgba(201,109,86,.22)}
+    .book-tab:hover,.book-tab.active{transform:translateY(-5px);box-shadow:0 18px 36px rgba(32,61,54,.13);border-color:rgba(201,109,86,.45)}
+    .book-tab.active{background:linear-gradient(180deg,#fff,#f9eee6)}
+    .book-tab h3{font-family:Cormorant Garamond,serif;font-size:1.55rem;line-height:1.02;color:var(--green);margin:.25rem 0 .65rem;padding-left:.25rem}.book-tab p{font-size:.88rem;color:var(--muted);line-height:1.45;padding-left:.25rem}.book-tab span{display:block;margin-top:.8rem;color:var(--terracotta);font-weight:900;font-size:.82rem;padding-left:.25rem}
+    .reading-room{background:white;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}.reading-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 1.2rem;border-bottom:1px solid var(--line);background:linear-gradient(90deg,rgba(243,223,210,.65),rgba(255,255,255,.92))}.reading-head h3{font-family:Cormorant Garamond,serif;font-size:1.8rem;color:var(--green);line-height:1}.reading-head p{color:var(--muted);font-size:.92rem}.open-book-link{font-weight:900;color:var(--terracotta);white-space:nowrap}.book-frame{width:100%;height:760px;border:0;display:block;background:white}.book-frame-wrap{display:none}.book-frame-wrap.active{display:block}
+    .soft-panel{background:white;border:1px solid var(--line);border-radius:18px;padding:1.6rem;box-shadow:var(--shadow)}
+    .soft-panel h3{font-family:Cormorant Garamond,serif;font-size:2rem;color:var(--green);margin-bottom:.8rem}
+    .soft-panel p{color:var(--muted);line-height:1.75;margin-bottom:.8rem}
+
+    .timeline-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin:1.5rem 0 2.5rem}
+    .timeline-item{background:white;border:1px solid var(--line);border-radius:16px;padding:1.25rem;box-shadow:var(--shadow)}
+    .timeline-item b{font-family:Cormorant Garamond,serif;font-size:1.55rem;color:var(--green);display:block;margin-bottom:.45rem}
+    .timeline-item p{color:var(--muted);line-height:1.65;font-size:.95rem}
+    .thanks-box{background:linear-gradient(120deg,rgba(201,109,86,.12),rgba(127,155,130,.12));border:1px solid var(--line);border-radius:18px;padding:1.6rem;box-shadow:var(--shadow);margin:1rem 0 2rem}
+    .thanks-box h3{font-family:Cormorant Garamond,serif;font-size:2rem;color:var(--green);margin-bottom:.6rem}
+    .thanks-box p{line-height:1.75;color:var(--ink)}
+    .mini-stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:1.2rem 0 2.2rem}
+    .mini-stat{background:white;border:1px solid var(--line);border-radius:16px;padding:1.2rem;text-align:center;box-shadow:var(--shadow)}
+    .mini-stat strong{display:block;font-family:Cormorant Garamond,serif;font-size:2.2rem;color:var(--terracotta);line-height:1}
+    .mini-stat span{display:block;margin-top:.4rem;color:var(--green);font-weight:800;font-size:.9rem}
+    @media(max-width:900px){.timeline-list,.mini-stat-grid{grid-template-columns:1fr}.library-intro{grid-template-columns:1fr}.bookshelf{grid-template-columns:repeat(2,1fr)}.book-frame{height:620px}.pano-card{height:310px}.science-banner{min-height:430px}.detail-hero{grid-template-columns:1fr}.feature-strip{grid-template-columns:1fr}.gallery-grid,.projects-grid,.resource-grid,.split-feature{grid-template-columns:1fr}.pdf-frame,.embed-frame{height:520px}.mobile-toggle{display:inline-flex;align-items:center;gap:.45rem}.menu{display:flex;position:fixed;top:82px;left:4%;right:4%;z-index:80;flex-direction:column;align-items:stretch;gap:0;background:rgba(255,253,249,.98);border:1px solid var(--line);border-radius:18px;box-shadow:0 22px 55px rgba(32,61,54,.18);padding:.75rem;max-height:calc(100vh - 104px);overflow:auto;opacity:0;visibility:hidden;transform:translateY(-12px);pointer-events:none;transition:.25s ease}.menu.open{opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto}.menu a{padding:1rem 1.1rem;border-radius:12px}.menu a:hover,.menu a.active{background:rgba(243,223,210,.55)}.menu a::after{display:none}.menu-backdrop{display:block;position:fixed;inset:82px 0 0;background:rgba(32,61,54,.22);z-index:70;opacity:0;visibility:hidden;pointer-events:none;transition:.25s ease}.menu-backdrop.open{opacity:1;visibility:visible;pointer-events:auto}.hero{grid-template-columns:1fr;text-align:center}.subtitle,.tagline{margin-left:auto;margin-right:auto}.small-line{margin-left:auto;margin-right:auto}.buttons,.socials{justify-content:center}.hero-art{min-height:auto}.portrait-brush{height:620px}.world-grid{grid-template-columns:1fr}.page-grid,.values,.footer-grid{grid-template-columns:1fr}.copyright{text-align:center}.quote{text-align:center}.footer-logo{text-align:center}}
+    @media(max-width:620px){.nav{height:74px}.logo{font-size:1.7rem}.menu{top:74px;max-height:calc(100vh - 92px)}.menu-backdrop{inset:74px 0 0}.mobile-toggle{padding:.55rem .75rem}.bookshelf{grid-template-columns:1fr}.book-frame{height:520px}.reading-head{align-items:flex-start;flex-direction:column}.pano-card{height:260px}.science-banner-content{padding:2rem}.gallery-grid,.projects-grid,.resource-grid,.split-feature{grid-template-columns:1fr}.embed-frame{height:460px}.hero-photo{height:310px}.world-card{grid-template-columns:1fr}.card-img{height:230px}.portrait-brush{height:540px}section{padding:4rem 0}h1{font-size:4.2rem}}
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container nav">
+      <a class="logo" href="#home" data-page="home">Sarra Ben Amara ♡</a>
+      <div class="menu">
+        <a class="active" href="#home" data-page="home">Home</a><a href="#contact">Contact</a>
+      </div>
+      <button class="mobile-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"><span>☰</span> Menu</button>
+    </nav>
+    <div class="menu-backdrop" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <div id="page-home" class="page active">
+    <section id="home" class="container hero">
+      <div>
+        <div class="hello">Hello! I’m</div>
+        <h1>Sarra <span>Ben Amara</span></h1>
+        <p class="subtitle">International Educator | Physics & Science Teacher | TESOL Certified | Educational Content Creator</p>
+        <div class="small-line"></div>
+        <p class="tagline">Nurturing curiosity and inspiring lifelong learners across cultures.</p>
+        <div class="buttons">
+          <a class="btn primary" href="#teaching-world">▣ Explore My World</a>
+          <a class="btn secondary" href="mailto:Sarah.ba.ifbs@gmail.com">✈ Get In Touch</a>
+        </div>
+        <div class="social-title">Let’s Connect</div>
+        <div class="socials"><a href="https://www.linkedin.com/in/sarra-ben-amara-051467167/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">in</a><a href="mailto:Sarah.ba.ifbs@gmail.com" aria-label="Email Sarra">✉</a></div>
+      </div>
+      <div class="hero-art">
+        <div class="portrait-brush">
+          <img class="brush-img real-img" src="https://i.imgur.com/crBrzsG.jpg" alt="Sarra Ben Amara real portrait">
+          <img class="brush-img persona-img" src="https://i.imgur.com/gTSjjWO.jpg" alt="Sarra Ben Amara teacher persona">
+        </div>
+      </div>
+    </section>
+
+    <section id="teaching-world">
+      <div class="container">
+        <div class="section-title"><h2>Explore My Teaching World</h2><div class="flourish">♡</div></div>
+        <div class="world-grid">
+          <a class="world-card" href="#science" data-page="science"><img class="card-img" src="https://i.imgur.com/5zR4ovd.jpg" alt="Science Class"><div><h3>Science Class</h3><div class="accent-line"></div><p>KS3 & KS4 lessons, worksheets, lesson plans, interactive activities and student work showcases.</p><span class="enter">Enter Science →</span></div></a>
+          <a class="world-card" href="#ict-robotics" data-page="ict-robotics"><img class="card-img" src="https://i.imgur.com/DaoFUa1.jpg" alt="ICT and Robotics Exhibition"><div><h3>ICT &amp; Robotics</h3><div class="accent-line"></div><p>Arduino projects, ICT lab practice, exhibition highlights, student teamwork and my robotics teaching book.</p><span class="enter">Enter ICT &amp; Robotics →</span></div></a>
+          <a class="world-card" href="#english" data-page="english"><img class="card-img" src="https://i.imgur.com/9CSUect.jpg" alt="English Classes"><div><h3>English Classes</h3><div class="accent-line"></div><p>Reading, grammar, lesson plans, worksheets, interactive homework and student books & creations.</p><span class="enter">Enter English →</span></div></a>
+          <a class="world-card" href="#leadership" data-page="leadership"><img class="card-img" src="https://i.imgur.com/2hA6ZmH.jpg" alt="Leadership and Educational Innovation"><div><h3>Leadership Portfolio</h3><div class="accent-line"></div><p>School events, teacher workshops, academic coordination and innovative learning initiatives.</p><span class="enter">Enter Leadership →</span></div></a>
+        </div>
+      </div>
+    </section>
+    </div>
+
+
+    <div id="page-science" class="page">
+      <section id="science" class="detail-page">
+        <div class="container">
+          <div class="science-banner">
+            <img src="https://i.imgur.com/PVERj5y.jpg" alt="Science and physics classroom inspiration">
+            <div class="science-banner-content">
+              <div class="kicker">Portfolio Section</div>
+              <h2>Science Class</h2>
+              <p>Exploring physics and chemistry through curiosity, experimentation, visual lesson notes and interactive classroom practice.</p>
+            </div>
+          </div>
+
+          <div class="philosophy-card">
+            <h3>Why I Love Physics</h3>
+            <p>Physics has always fascinated me because it explains the hidden rules behind the world around us: motion, light, electricity, sound, pressure, energy and the forces that shape everyday life.</p>
+            <p>In my classroom, I want students to feel that science is not only a subject in a textbook. It is a way to understand why things happen, how systems work, and how ideas can be tested through observation and evidence.</p>
+            <p>My aim is to transform abstract concepts into meaningful learning experiences through experiments, demonstrations, interactive games, diagrams, lesson notes and hands-on problem solving.</p>
+            <a class="btn secondary" href="#teaching-world" data-page="home">← Back to Teaching World</a>
+          </div>
+
+          <h2 class="block-title">Practical Science Investigations</h2>
+          <p class="block-intro">Science becomes meaningful when students can observe, test and discuss it. These practical class moments show experimentation, teamwork, observation, and the use of scientific equipment to connect theory with real classroom experience.</p>
+          <div class="panorama" aria-label="Science experiment gallery">
+            <div class="pano-card"><img src="https://i.imgur.com/9AGeZGT.jpg" alt="Science class experiment"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/lwBwsAe.jpg" alt="Students doing science experiment"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/EAYjnKm.jpg" alt="Science experiment materials"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/01yPKSB.jpg" alt="Practical science work"></div>
+          </div>
+
+          <h2 class="block-title">Learning Physics Through Play</h2>
+          <p class="block-intro">With Year 10, I used Kahoot to turn physics revision into an active, competitive and enjoyable experience. Students reviewed key concepts, answered questions quickly, discussed mistakes and stayed engaged while reinforcing their scientific understanding.</p>
+          <div class="gallery-grid">
+            <div class="gallery-card"><img src="https://i.imgur.com/kngwPzC.jpg" alt="Year 10 Kahoot physics activity"><p>Year 10 students engaging with physics questions through Kahoot.</p></div>
+            <div class="gallery-card"><img src="https://i.imgur.com/F4Cafsg.jpg" alt="Students answering physics Kahoot"><p>Interactive revision that keeps students focused and motivated.</p></div>
+            <div class="gallery-card"><img src="https://i.imgur.com/wImoFnk.jpg" alt="Physics class Kahoot competition"><p>Competition, discussion and immediate feedback during revision.</p></div>
+            <div class="gallery-card"><img src="https://i.imgur.com/U1EFPpq.jpg" alt="Physics students having fun"><p>Students having fun while strengthening physics understanding.</p></div>
+          </div>
+
+          <h2 class="block-title">Chemistry Lesson Notes</h2>
+          <p class="block-intro">I create clear, visual and student-friendly chemistry notes to support classroom explanations and independent revision. The aim is to make complex ideas easier to follow through structured layouts, keywords, diagrams and simplified explanations.</p>
+          <div class="lesson-showcase">
+            <div class="lesson-shot"><img src="https://i.imgur.com/zOkEXPH.jpg" alt="Chemistry lesson note"><p>Chemistry notes designed for clarity and revision.</p></div>
+            <div class="lesson-shot"><img src="https://i.imgur.com/BGCyQ6H.jpg" alt="Chemistry visual lesson note"><p>Visual explanations that support key scientific vocabulary.</p></div>
+            <div class="lesson-shot"><img src="https://i.imgur.com/W9yxQq5.jpg" alt="Chemistry classroom note"><p>Structured learning material shared with students.</p></div>
+            <div class="lesson-shot"><img src="https://i.imgur.com/9PJ1Zcr.jpg" alt="Chemistry lesson note example"><p>Additional chemistry note designed to support clear classroom explanation and student revision.</p></div>
+          </div>
+
+          <h2 class="block-title">Biology Lesson Notes</h2>
+          <p class="block-intro">Biology resources are also part of my science teaching practice. These lesson-note examples support visual learning, key vocabulary development and conceptual understanding through structured explanations.</p>
+          <div class="lesson-showcase">
+            <div class="lesson-shot"><img src="https://i.imgur.com/L5bbwiv.jpg" alt="Biology lesson note"><p>Biology notes presented in a clear and student-friendly format.</p></div>
+            <div class="lesson-shot"><img src="https://i.imgur.com/eOGTH5R.jpg" alt="Biology classroom note"><p>Visual biology support for terminology, diagrams and core concepts.</p></div>
+            <div class="lesson-shot"><img src="https://i.imgur.com/Fjhl2fG.jpg" alt="Biology lesson material"><p>Structured biology material used to support classroom learning and review.</p></div>
+          </div>
+
+          <h2 class="block-title">Physics Lesson Notes</h2>
+          <p class="block-intro">My physics lesson notes combine explanations, examples, diagrams and key terms to help students understand abstract concepts and build confidence in solving problems independently.</p>
+          <div class="lesson-showcase">
+            <div class="lesson-shot"><img src="https://i.imgur.com/GkAnk9k.jpg" alt="Physics lesson note"><p>Physics concepts explained through structured lesson notes.</p></div>
+            <div class="lesson-shot"><img src="https://i.imgur.com/jgZZHJ6.jpg" alt="Physics visual note"><p>Visual support for formulas, principles and scientific reasoning.</p></div>
+            <div class="lesson-shot"><img src="https://i.imgur.com/xSdNlin.jpg" alt="Physics classroom resource"><p>Resources that support classroom teaching and revision.</p></div>
+          </div>
+
+          <h2 class="block-title">Anatomy of the Human Body</h2>
+          <p class="block-intro">With Year 4, students explored the skeleton and the main bones of the human body through an active naming activity. This kind of visual and practical learning helps younger learners connect scientific vocabulary with real body structures while building confidence in speaking and observation.</p>
+          <div class="panorama" aria-label="Year 4 skeleton and bones activity gallery">
+            <div class="pano-card"><img src="https://i.imgur.com/Ksr5Tzy.jpg" alt="Year 4 students naming bones in the human body"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/VXMU1LY.jpg" alt="Students learning skeleton and bones"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/VV6qY74.jpg" alt="Human body anatomy classroom activity"></div>
+          </div>
+
+          <h2 class="block-title">Hands-on Electricity and Circuits</h2>
+          <p class="block-intro">Students learn circuits by building, testing and troubleshooting. These activities encourage collaboration, careful observation, problem-solving and confidence with practical physics.</p>
+          <div class="gallery-grid">
+            <div class="gallery-card"><img src="https://i.imgur.com/OOjk4QG.jpg" alt="Student working on circuits"><p>Students building circuits and testing their understanding.</p></div>
+            <div class="gallery-card"><img src="https://i.imgur.com/fIFHXzX.jpg" alt="Circuit practical activity"><p>Hands-on electricity work with components and connections.</p></div>
+            <div class="gallery-card"><img src="https://i.imgur.com/ekGHUY5.jpg" alt="Students testing circuits"><p>Collaborative troubleshooting and circuit testing.</p></div>
+          </div>
+
+          <div class="science-quote">“Science is not a collection of facts. It is a way of thinking.”<span>— Carl Sagan</span></div>
+        </div>
+      </section>
+    </div>
+
+
+    <div id="page-english" class="page">
+      <section id="english" class="detail-page">
+        <div class="container">
+          <div class="detail-hero">
+            <div>
+              <div class="kicker">Portfolio Section</div>
+              <h2 class="detail-title">English Classes</h2>
+              <p class="detail-copy">Holding a TESOL certification has shaped the way I teach English: not only as a language subject, but as a tool for communication, creativity and exploration. I use Cambridge Global English as a strong curriculum base, then extend units through interdisciplinary projects, interactive revision, QR-accessible lesson support, games, differentiated materials, student publishing and classroom-based creativity.</p>
+              <a class="btn secondary" href="#teaching-world" data-page="home">← Back to Teaching World</a>
+            </div>
+            <img class="hero-photo" src="https://i.imgur.com/9CSUect.jpg" alt="English classroom setting">
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-pill"><b>Cambridge Global English</b><p>Reading, grammar, speaking, writing and unit-based progression supported with lesson notes and revision packs.</p></div>
+            <div class="feature-pill"><b>Creative Publishing</b><p>Students' stories and crafted books are transformed into digital eBooks they can share with classmates and families.</p></div>
+            <div class="feature-pill"><b>Interactive Support</b><p>QR codes, ClassDojo links, revision websites and games help students continue learning beyond the classroom.</p></div>
+          </div>
+
+          <h2 class="block-title">English as a Creative Learning Space</h2>
+          <div class="philosophy-card">
+            <h3>My Approach to English Teaching</h3>
+            <p>I love teaching English because it allows students to build voice, confidence and imagination. Through Cambridge Global English, I guide learners through structured language development while also creating space for projects, stories, debate, collaboration and digital production.</p>
+            <p>When a unit offers a theme, I try to turn it into something students can experience. A reading topic can become a book. A vocabulary unit can become a game. A science-related text can become an interdisciplinary project. This helps students understand that English is not only a subject to study, but a language they can use to create, explain, present and connect with others.</p>
+          </div>
+
+          <h2 class="block-title">Worksheets, Lesson Support and Classroom Practice</h2>
+          <p class="block-intro">These classroom resources show how I support English learning through structured worksheets, guided tasks and visual lesson support. Materials are designed to help students practise grammar, vocabulary, reading and writing with clarity.</p>
+          <div class="panorama" aria-label="English worksheets and classroom practice gallery">
+            <div class="pano-card"><img src="https://i.imgur.com/wsmQ2f9.jpg" alt="English worksheets and lesson support"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/R5SI34d.jpg" alt="English classroom materials"></div>
+          </div>
+
+          <h2 class="block-title">Year 8 Revision Pack</h2>
+          <p class="block-intro">A structured revision pack used to support Year 8 students with grammar, vocabulary, reading and exam preparation.</p>
+          <iframe class="pdf-frame" src="https://drive.google.com/file/d/1xe20j6NoSJaVUkATk0zHT6Ypev6zXocn/preview" allow="autoplay" title="Year 8 English Revision Pack"></iframe>
+
+          <h2 class="block-title">Interactive Grammar Revision</h2>
+          <p class="block-intro">This interactive revision website was created for Checkpoint Year 6 grammar review. Students accessed it through QR code and ClassDojo so they could practise independently through lessons, exercises and revision tasks.</p>
+          <iframe class="embed-frame" src="https://sarrbenamara.github.io/Term2--Revision-y6-7/" title="Checkpoint Year 6 Grammar Revision"></iframe>
+
+          <h2 class="block-title">Student Publications Library</h2>
+          <p class="block-intro">One of the projects I enjoy most is transforming students into published authors. Students write, illustrate and develop their own books as part of interdisciplinary Cambridge Global English projects, then I convert their work into interactive digital flipbooks that can be read directly inside this portfolio.</p>
+          <div class="student-library" aria-label="Interactive student publications library">
+            <div class="library-intro">
+              <div>
+                <div class="library-label">Digital Reading Room</div>
+                <h3 class="library-title">From Writers to Published Authors</h3>
+              </div>
+              <p>This library gives students an authentic audience. Their work can be shared with classmates, families and school visitors, while the portfolio itself demonstrates how writing projects become real digital publications.</p>
+            </div>
+            <div class="bookshelf" role="tablist" aria-label="Choose a student book">
+              <button class="book-tab active" type="button" data-book="book-fourat"><h3>Architecture Through Time</h3><p>Created by Fourat Albouechi</p><span>Open in reading room →</span></button>
+              <button class="book-tab" type="button" data-book="book-yasmine"><h3>Architecture Through Time</h3><p>Created by Yasmine Youssef</p><span>Open in reading room →</span></button>
+              <button class="book-tab" type="button" data-book="book-mewen"><h3>Architecture Through Time</h3><p>Created by Mewen Eechout</p><span>Open in reading room →</span></button>
+              <button class="book-tab" type="button" data-book="book-humans"><h3>Humans Team vs Animals Team</h3><p>Year 6 stories combining sports and living things</p><span>Open in reading room →</span></button>
+            </div>
+            <div class="reading-room">
+              <div class="book-frame-wrap active" id="book-fourat">
+                <div class="reading-head"><div><h3>Architecture Through Time</h3><p>Created by Fourat Albouechi</p></div><a class="open-book-link" href="https://sarrbenamara.github.io/Fouratsbook-architecturethroughtime/" target="_blank" rel="noopener">Open full page ↗</a></div>
+                <iframe class="book-frame" src="https://sarrbenamara.github.io/Fouratsbook-architecturethroughtime/" title="Fourat Albouechi Architecture Through Time interactive book"></iframe>
+              </div>
+              <div class="book-frame-wrap" id="book-yasmine">
+                <div class="reading-head"><div><h3>Architecture Through Time</h3><p>Created by Yasmine Youssef</p></div><a class="open-book-link" href="https://sarrbenamara.github.io/YasmineYoussef-Architecturethroughtime/" target="_blank" rel="noopener">Open full page ↗</a></div>
+                <iframe class="book-frame" src="https://sarrbenamara.github.io/YasmineYoussef-Architecturethroughtime/" title="Yasmine Youssef Architecture Through Time interactive book"></iframe>
+              </div>
+              <div class="book-frame-wrap" id="book-mewen">
+                <div class="reading-head"><div><h3>Architecture Through Time</h3><p>Created by Mewen Eechout</p></div><a class="open-book-link" href="https://sarrbenamara.github.io/MewenEechout-Architecturethroughtime/" target="_blank" rel="noopener">Open full page ↗</a></div>
+                <iframe class="book-frame" src="https://sarrbenamara.github.io/MewenEechout-Architecturethroughtime/" title="Mewen Eechout Architecture Through Time interactive book"></iframe>
+              </div>
+              <div class="book-frame-wrap" id="book-humans">
+                <div class="reading-head"><div><h3>Humans Team vs Animals Team</h3><p>Year 6 creative writing project with a game on the back cover</p></div><a class="open-book-link" href="https://sarrbenamara.github.io/HumansteamVsAniamlsteam-Mewen-s-book/" target="_blank" rel="noopener">Open full page ↗</a></div>
+                <iframe class="book-frame" src="https://sarrbenamara.github.io/HumansteamVsAniamlsteam-Mewen-s-book/" title="Humans Team vs Animals Team interactive student book"></iframe>
+              </div>
+            </div>
+          </div>
+
+          <h2 class="block-title">Vocabulary Revision Pack</h2>
+          <p class="block-intro">This interactive Year 8 vocabulary resource supports revision through digital practice and accessible student-friendly activities.</p>
+          <iframe class="embed-frame" src="https://sarrbenamara.github.io/Year8-Revision-Unit5/" title="Year 8 Vocabulary Revision Unit 5"></iframe>
+
+          <h2 class="block-title">Renewable Energy: English, ICT and Physics</h2>
+          <p class="block-intro">Within the Year 8 curriculum, the renewable energy unit became a hands-on interdisciplinary project. Students worked collaboratively to build a hydroelectric model while using English vocabulary, ICT skills and scientific understanding of generated electricity.</p>
+          <div class="panorama" aria-label="Hydroelectric project gallery">
+            <div class="pano-card"><img src="https://i.imgur.com/nKfjm3A.jpg" alt="Hydroelectric project student work"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/ArXcwxa.jpg" alt="Students building renewable energy project"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/UssviE8.jpg" alt="Hydroelectric model project"></div>
+          </div>
+          <p class="block-intro">The project worksheet combines English vocabulary, ICT tasks and the physics behind electricity generation.</p>
+          <iframe class="pdf-frame" src="https://drive.google.com/file/d/1PvvcuevD7jKKiEs5vjzwQKCUIEvvjSz7/preview" allow="autoplay" title="Renewable Energy Project Worksheet"></iframe>
+
+          <h2 class="block-title">Entrepreneurship and Brand-Building Event</h2>
+          <p class="block-intro">During a unit about entrepreneurship and branding, students explored logos, brands, slogans and product presentation. By the end of the unit, they organised a school event where they showcased products such as crafted squishy balls, baked goods and clay XO games, presenting and selling them to other classes using imaginary money. It became an authentic, joyful learning moment where English supported communication, marketing and confidence.</p>
+          <iframe class="video-frame" src="https://drive.google.com/file/d/1kgqpkpBqYkEWQ4Toa9ONVWkwtvjHQNKB/preview" allow="autoplay" title="Entrepreneurship Event Video"></iframe>
+
+          <div class="note-box"><strong>Portfolio note:</strong> This page can continue growing with more worksheets, lesson plans, book covers, ClassDojo evidence, QR-linked activities, differentiated materials, revision packs and student-created projects.</div>
+        </div>
+      </section>
+    </div>
+
+
+    <div id="page-ict-robotics" class="page">
+    <section id="ict-robotics" class="detail-page">
+      <div class="container">
+        <div class="detail-hero">
+          <div>
+            <div class="kicker">Portfolio Section</div>
+            <h2 class="detail-title">ICT &amp; Robotics</h2>
+            <p class="detail-copy">This section presents my ICT and Robotics classroom practice, from structured lessons and lab routines to student teamwork, Arduino-based projects and exhibition outcomes. It shows how learners moved from understanding components and circuits to designing, testing and presenting working solutions.</p>
+            <a class="btn secondary" href="#teaching-world" data-page="home">← Back to Teaching World</a>
+          </div>
+          <img class="hero-photo" src="https://i.imgur.com/5GSPoKk.jpg" alt="ICT and Robotics lab board">
+        </div>
+
+        <div class="feature-strip">
+          <div class="feature-pill"><b>Classroom Setting</b><p>Lab routines, board work, component explanation, guided practice and collaborative troubleshooting.</p></div>
+          <div class="feature-pill"><b>Student Collaboration</b><p>Students worked in groups, shared roles, tested circuits and refined their projects through feedback.</p></div>
+          <div class="feature-pill"><b>Exhibition Evidence</b><p>Selected projects from different year groups demonstrate progression, creativity and applied problem-solving.</p></div>
+        </div>
+
+        <h2 class="block-title">Robotics Book Extract</h2>
+        <p class="block-intro">This embedded PDF is an extract from my own robotics teaching book, created and used with my students to support lessons, project building and guided classroom practice.</p>
+        <iframe class="pdf-frame" src="https://drive.google.com/file/d/17eVIPMTthb4KuoXetu0UjmnZcOB304oG/preview" allow="autoplay" title="Robotics Book Extract"></iframe>
+
+        <h2 class="block-title">Students Working in Groups</h2>
+        <p class="block-intro">These classroom moments show students collaborating, sharing responsibilities, testing ideas and developing the communication skills needed to complete their robotics projects successfully.</p>
+        <div class="gallery-grid">
+          <div class="gallery-card"><img src="https://i.imgur.com/Xdq6Dop.jpg" alt="Students working in groups"><p>Students working collaboratively during robotics practice.</p></div>
+          <div class="gallery-card"><img src="https://i.imgur.com/JcNtsAJ.jpg" alt="Students building robotics projects"><p>Hands-on group work with components and project materials.</p></div>
+          <div class="gallery-card"><img src="https://i.imgur.com/Etf7xqa.jpg" alt="Students testing robotics projects"><p>Testing, discussing and improving project outcomes together.</p></div>
+          <div class="gallery-card"><img src="https://i.imgur.com/pCvL46y.jpg" alt="Students collaborating in class"><p>Collaborative learning that supports confidence, coexistence and achievement.</p></div>
+        </div>
+
+        <h2 class="block-title">Selected Exhibition Projects</h2>
+        <p class="block-intro">The exhibition included more projects than the selection below. These featured examples highlight the range of ideas students developed across different year groups, from safety systems to smart automation and assistive technology.</p>
+        <div class="projects-grid">
+          <article class="project-card"><img src="https://i.imgur.com/NiLg1Zb.jpg" alt="Smart Train Barrier Project"><div><h3>Smart Train Barrier</h3><p class="year">Year 7</p><p>An automated barrier project introducing sensors, timing logic and real-world transport safety concepts.</p></div></article>
+          <article class="project-card"><img src="https://i.imgur.com/lcY3gLE.jpg" alt="White Cane Project"><div><h3>White Cane</h3><p class="year">Year 12</p><p>An assistive technology project using obstacle detection to connect robotics with accessibility and social impact.</p></div></article>
+          <article class="project-card"><img src="https://i.imgur.com/Y15yMVW.jpg" alt="Radar System"><div><h3>Radar System</h3><p class="year">Year 10</p><p>A sensor-based scanning system combining ultrasonic detection, servo motion and visual interpretation.</p></div></article>
+          <article class="project-card"><img src="https://i.imgur.com/Rr7mCOT.jpg" alt="Smart Parking System"><div><h3>Smart Parking System</h3><p class="year">Year 8</p><p>A model parking solution showing counting logic, automation and practical use of sensors.</p></div></article>
+          <article class="project-card"><img src="https://i.imgur.com/4FT7Tq9.jpg" alt="Gas and Flame Detecting System"><div><h3>Gas &amp; Flame Detector</h3><p class="year">Year 8</p><p>A safety-focused project using detection modules to alert users to environmental risks.</p></div></article>
+          <article class="project-card"><img src="https://i.imgur.com/l5JSqRn.jpg" alt="Smart Dustbin"><div><h3>Smart Dustbin</h3><p class="year">Year 10</p><p>An automatic bin project demonstrating servo control, distance sensing and hygienic design thinking.</p></div></article>
+          <article class="project-card"><img src="https://i.imgur.com/eFvr6r8.jpg" alt="Password Lock Door"><div><h3>Password Lock Door</h3><p class="year">Year 7</p><p>A security-themed project introducing coded access, input logic and controlled output mechanisms.</p></div></article>
+          <article class="project-card"><img src="https://i.imgur.com/P7OW0V0.jpg" alt="Car Speed Detector"><div><h3>Car Speed Detector</h3><p class="year">Year 7</p><p>A project connecting measurement, motion and detection to a familiar traffic-safety context.</p></div></article>
+        </div>
+
+        <div class="note-box"><strong>Note:</strong> This is a selected showcase only. More exhibition projects, certificates, videos, student explanations and QR-linked robotics resources can be added to this page as the portfolio grows.</div>
+      </div>
+    </section>
+    </div>
+
+
+    <div id="page-leadership" class="page">
+      <section id="leadership" class="detail-page">
+        <div class="container">
+          <div class="science-banner">
+            <img src="https://i.imgur.com/2hA6ZmH.jpg" alt="Leadership and cultural event at school">
+            <div class="science-banner-content">
+              <div class="kicker">Leadership Portfolio</div>
+              <h2>Leadership &amp; Educational Innovation</h2>
+              <p>Building collaborative learning communities through curriculum leadership, cultural events, teacher development, educational technology and student-centred initiatives.</p>
+            </div>
+          </div>
+
+          <div class="philosophy-card">
+            <h3>Academic Leadership &amp; School Development</h3>
+            <p>My leadership work has extended beyond classroom teaching into academic coordination, departmental support, event organisation and professional learning. In this role, I have supported curriculum implementation, encouraged collaboration between teachers, contributed to peer observation practice, monitored student progress and helped organise school-wide initiatives that strengthen the learning culture of the school.</p>
+            <p>As part of my Head of Secondary / Head of English Department responsibilities, I have worked on supporting colleagues, preparing resources, coordinating events, contributing to assessment follow-up and promoting innovative teaching approaches that combine English, science, ICT, robotics and educational technology.</p>
+            <div class="feature-strip">
+              <div class="feature-pill"><b>Academic Coordination</b><p>Curriculum support, student progress follow-up, department organisation and teaching quality.</p></div>
+              <div class="feature-pill"><b>Teacher Development</b><p>Peer support, Smartboard training, AI workshops and practical technology integration.</p></div>
+              <div class="feature-pill"><b>Whole-School Events</b><p>Cultural collaboration, Spelling Bee, Robotics Exhibition and end-of-year celebrations.</p></div>
+            </div>
+            <a class="btn secondary" href="#teaching-world" data-page="home">← Back to Teaching World</a>
+          </div>
+
+          <h2 class="block-title">Cultural Collaboration with the Royal Embassy of the Kingdom of Saudi Arabia</h2>
+          <p class="block-intro">One of the most meaningful events I organised was a cultural collaboration with the Royal Embassy of the Kingdom of Saudi Arabia. The event enriched our international school environment by giving students the opportunity to discover Saudi culture, traditions and heritage through an authentic and beautifully prepared stand.</p>
+          <div class="panorama">
+            <div class="pano-card"><img src="https://i.imgur.com/2hA6ZmH.jpg" alt="Saudi cultural collaboration event"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/UCSp7CM.jpg" alt="Saudi cultural stand at school"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/ru75jZY.jpg" alt="Students discovering Saudi culture"></div>
+          </div>
+          <div class="thanks-box">
+            <h3>Special Thanks</h3>
+            <p>My sincere appreciation goes to <strong>Mr. Al Munbhi</strong> for his generous support and valuable assistance in facilitating the cultural stand and helping with the organisation of this event. His contribution played an important role in making the experience memorable, well-organised and meaningful for our students and school community.</p>
+          </div>
+
+          <h2 class="block-title">Teacher Workshops: AI &amp; Smartboard Practice</h2>
+          <p class="block-intro">I organised hands-on team workshops focused on artificial intelligence and Smartboard use. Teachers explored the real classroom potential of interactive boards through practical activities, collaborative demonstrations and direct experimentation with digital tools.</p>
+          <div class="panorama">
+            <div class="pano-card"><img src="https://i.imgur.com/T2eGsBP.jpg" alt="Teacher workshop on Smartboard use"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/CM1HZY4.jpg" alt="Team workshop with teachers"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/080clw0.jpg" alt="AI and Smartboard workshop activity"></div>
+          </div>
+          <div class="timeline-list">
+            <div class="timeline-item"><b>AI in Education</b><p>Teachers discussed how AI can support planning, differentiation, lesson support and creative classroom resources.</p></div>
+            <div class="timeline-item"><b>Smartboard Discovery</b><p>Teachers practised using interactive board tools to create engaging, hands-on classroom moments.</p></div>
+            <div class="timeline-item"><b>Collaborative Practice</b><p>Workshop activities encouraged teachers to test, share and reflect on classroom implementation.</p></div>
+            <div class="timeline-item"><b>Technology Confidence</b><p>The goal was to make educational technology feel practical, accessible and directly useful for teaching.</p></div>
+          </div>
+
+          <h2 class="block-title">IFBS Spelling Bee Competition</h2>
+          <p class="block-intro">For the Spelling Bee Competition, I created a complete digital preparation system for students across the school. Learners used interactive games, spelling lists, flashcards and final-round practice tools to prepare at school and at home.</p>
+          <div class="student-library spelling-library">
+            <div class="library-intro">
+              <div>
+                <div class="library-label">Interactive preparation system</div>
+                <div class="library-title">Spelling Bee Digital Games</div>
+              </div>
+              <p>These interactive games and flashcards are embedded directly inside the portfolio so visitors can explore how students prepared without leaving the page. Learners used them through QR codes, ClassDojo and classroom rounds.</p>
+            </div>
+
+            <div class="bookshelf">
+              <button class="book-tab active" type="button" data-book="spelling-y1-y2"><h3>Years 1–2</h3><p>Interactive spelling practice for younger learners.</p><span>Play inside portfolio</span></button>
+              <button class="book-tab" type="button" data-book="spelling-y3-y6"><h3>Years 3–6</h3><p>Primary Spelling Bee preparation game.</p><span>Play inside portfolio</span></button>
+              <button class="book-tab" type="button" data-book="spelling-secondary-flashcards"><h3>Secondary Flashcards</h3><p>Flip-card revision with definitions.</p><span>Open inside portfolio</span></button>
+              <button class="book-tab" type="button" data-book="spelling-class-round"><h3>Class Round</h3><p>Practice game for secondary class rounds.</p><span>Play inside portfolio</span></button>
+              <button class="book-tab" type="button" data-book="spelling-final-round"><h3>Final Round</h3><p>Final challenge prepared for the winners.</p><span>Play inside portfolio</span></button>
+            </div>
+
+            <div class="reading-room">
+              <div class="reading-head">
+                <div>
+                  <h3>Embedded Spelling Bee Resource Viewer</h3>
+                  <p>Select a game above to preview and interact with it directly here.</p>
+                </div>
+              </div>
+              <div id="spelling-y1-y2" class="book-frame-wrap active"><iframe class="book-frame" src="https://sarrbenamara.github.io/year-1---2-/" title="Years 1 and 2 Spelling Bee game"></iframe></div>
+              <div id="spelling-y3-y6" class="book-frame-wrap"><iframe class="book-frame" src="https://sarrbenamara.github.io/year3to6spelling-bee/" title="Years 3 to 6 Spelling Bee game"></iframe></div>
+              <div id="spelling-secondary-flashcards" class="book-frame-wrap"><iframe class="book-frame" src="https://sarrbenamara.github.io/Spelling-bee-flashcard-secondary/" title="Secondary Spelling Bee flashcards"></iframe></div>
+              <div id="spelling-class-round" class="book-frame-wrap"><iframe class="book-frame" src="https://sarrbenamara.github.io/splellign-be-secondary-practice-/" title="Secondary Spelling Bee class round game"></iframe></div>
+              <div id="spelling-final-round" class="book-frame-wrap"><iframe class="book-frame" src="https://sarrbenamara.github.io/Final-Round-SpellingBeeIFBS/" title="Final round Spelling Bee game"></iframe></div>
+            </div>
+          </div>
+          <h2 class="block-title">Competition Preparation &amp; Final Round</h2>
+          <div class="panorama">
+            <div class="pano-card"><img src="https://i.imgur.com/CzNaqyG.jpg" alt="Year 5 Spelling Bee practice"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/tOf9XY1.jpg" alt="Year 5 students practising spelling"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/e67ZeIE.jpg" alt="Year 1 students practising Spelling Bee"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/DtYlAIY.jpg" alt="Spelling Bee final round"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/m4izqVq.jpg" alt="School Spelling Bee final"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/fHDsxgS.jpg" alt="Students during final round"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/gzI2AMU.jpg" alt="Spelling Bee winner"></div>
+          </div>
+          <div class="note-box"><strong>Certificates:</strong> Certificate samples and award documents can be added here later as PDF previews or image cards.</div>
+
+          <h2 class="block-title">Robotics Exhibition Leadership</h2>
+          <p class="block-intro">The Robotics Exhibition was designed and coordinated as a complete showcase of student creativity, engineering thinking and Arduino-based problem solving. Students presented their projects to parents, students and visitors through guided tours, explanations and demonstrations across the exhibition space.</p>
+          <div class="mini-stat-grid">
+            <div class="mini-stat"><strong>13+</strong><span>Projects Prepared</span></div>
+            <div class="mini-stat"><strong>Y7–Y12</strong><span>Student Teams</span></div>
+            <div class="mini-stat"><strong>Arduino</strong><span>Hands-on Design</span></div>
+            <div class="mini-stat"><strong>Parents</strong><span>Reception &amp; Tours</span></div>
+          </div>
+          <div class="panorama">
+            <div class="pano-card"><img src="https://i.imgur.com/DaoFUa1.jpg" alt="Robotics Exhibition group and display"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/Y15yMVW.jpg" alt="Radar system project"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/Rr7mCOT.jpg" alt="Smart parking system"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/l5JSqRn.jpg" alt="Smart dustbin project"></div>
+          </div>
+          <div class="thanks-box">
+            <h3>Exhibition Preparation &amp; Reception</h3>
+            <p>The exhibition required project planning, student coaching, table organisation, project descriptions, visual presentation and guided interaction with visitors. Students were encouraged to explain the purpose, circuit logic and real-life application of their work, turning the event into both a celebration and an assessment of practical learning.</p>
+          </div>
+
+          <h2 class="block-title">End-of-Year Show: History Speaks Again &amp; IGCSE Graduation</h2>
+          <p class="block-intro">I led the end-of-year show where Year 7 and Year 8 students presented <strong>History Speaks Again</strong>, followed by the IGCSE graduation. The event combined performance, public speaking, student confidence, school celebration and formal recognition of achievement.</p>
+          <iframe class="video-frame" src="https://drive.google.com/file/d/1Wz16lBdx3BWTub-2bXdZio6Gdp4RvRg5/preview" allow="autoplay" allowfullscreen></iframe>
+          <div class="panorama">
+            <div class="pano-card"><img src="https://i.imgur.com/zApSfLV.jpg" alt="End of year show event"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/5Zh6S1w.jpg" alt="Students during History Speaks Again"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/dJp5jXN.jpg" alt="School show performance"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/JkehLvD.jpg" alt="IGCSE graduation event"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/CmAvnU4.jpg" alt="Students at end of year celebration"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/24eU4D2.jpg" alt="Graduation and school ceremony"></div>
+            <div class="pano-card"><img src="https://i.imgur.com/dr7fUbk.jpg" alt="End of year show moment"></div>
+          </div>
+
+          <h2 class="block-title">Celebrating Student Achievement</h2>
+          <div class="split-feature">
+            <div class="soft-panel">
+              <h3>Report Card Day Recognition</h3>
+              <p>On report card day, I prepared a special moment for my students by giving them certificates and a small edible gift. I wanted each learner to feel that their effort was seen, valued and celebrated.</p>
+              <p>For me, education is not only about marks. It is also about helping students feel proud of their progress and motivated to continue learning with confidence.</p>
+            </div>
+            <div class="gallery-card"><img src="https://i.imgur.com/r8yYx2K.jpg" alt="Report card day gifts and certificates"><p>Certificates and small gifts prepared to recognise student effort and achievement.</p></div>
+          </div>
+
+          <div class="science-quote">“Leadership in education is creating the conditions where students and teachers can grow with confidence.”<span>— Sarra Ben Amara</span></div>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <footer id="contact"><div class="container footer-grid"><div><div class="footer-logo">Sarra Ben Amara ♡</div><p>International Educator | Physics & Science Teacher | TESOL Certified | Educational Content Creator</p></div><div class="quote">“Education is not the learning of facts,<br>but the training of the mind to think.”<br><span style="color:#f2b6a5">— Albert Einstein</span></div><div class="copyright">© 2026–2027 Sarra Ben Amara.<br>All Rights Reserved.<br><br><a href="mailto:Sarah.ba.ifbs@gmail.com">Sarah.ba.ifbs@gmail.com</a><br><a href="https://www.linkedin.com/in/sarra-ben-amara-051467167/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></div></div></footer>
+
+  <script>
+    const mobileToggle = document.querySelector('.mobile-toggle');
+    const menu = document.querySelector('.menu');
+    const menuBackdrop = document.querySelector('.menu-backdrop');
+
+    function closeMobileMenu(){
+      if(menu){ menu.classList.remove('open'); }
+      if(menuBackdrop){ menuBackdrop.classList.remove('open'); }
+      if(mobileToggle){ mobileToggle.setAttribute('aria-expanded', 'false'); }
+    }
+
+    function toggleMobileMenu(){
+      if(!menu) return;
+      const isOpen = menu.classList.toggle('open');
+      if(menuBackdrop){ menuBackdrop.classList.toggle('open', isOpen); }
+      if(mobileToggle){ mobileToggle.setAttribute('aria-expanded', String(isOpen)); }
+    }
+
+    if(mobileToggle){ mobileToggle.addEventListener('click', toggleMobileMenu); }
+    if(menuBackdrop){ menuBackdrop.addEventListener('click', closeMobileMenu); }
+    window.addEventListener('resize', () => { if(window.innerWidth > 900){ closeMobileMenu(); } });
+
+    function showPage(pageName, scrollTarget){
+      closeMobileMenu();
+      document.querySelectorAll('.page').forEach(page => page.classList.remove('active'));
+      const selected = document.getElementById('page-' + pageName);
+      if(selected){ selected.classList.add('active'); }
+      document.querySelectorAll('.menu a').forEach(a => a.classList.remove('active'));
+      const activeLink = document.querySelector('.menu a[data-page="' + pageName + '"]');
+      if(activeLink){ activeLink.classList.add('active'); }
+      setTimeout(() => {
+        const target = document.querySelector(scrollTarget || (pageName === 'home' ? '#home' : '#' + pageName));
+        if(target){ target.scrollIntoView({behavior:'smooth', block:'start'}); }
+      }, 30);
+    }
+
+
+    function openStudentBook(bookId){
+      document.querySelectorAll('.book-frame-wrap').forEach(book => book.classList.remove('active'));
+      document.querySelectorAll('.book-tab').forEach(tab => tab.classList.remove('active'));
+      const selectedBook = document.getElementById(bookId);
+      const selectedTab = document.querySelector('.book-tab[data-book="' + bookId + '"]');
+      if(selectedBook){ selectedBook.classList.add('active'); }
+      if(selectedTab){ selectedTab.classList.add('active'); }
+      const room = document.querySelector('.reading-room');
+      if(room){ room.scrollIntoView({behavior:'smooth', block:'nearest'}); }
+    }
+
+    document.addEventListener('click', function(event){
+      const bookTab = event.target.closest('.book-tab');
+      if(bookTab){ openStudentBook(bookTab.dataset.book); }
+    });
+
+    document.querySelectorAll('[data-page]').forEach(link => {
+      link.addEventListener('click', function(event){
+        const pageName = this.getAttribute('data-page');
+        if(!pageName) return;
+        event.preventDefault();
+        const target = this.getAttribute('href') || (pageName === 'home' ? '#home' : '#' + pageName);
+        history.pushState(null, '', target);
+        showPage(pageName, target);
+      });
+    });
+
+    window.addEventListener('popstate', () => {
+      if(location.hash === '#ict-robotics'){ showPage('ict-robotics', '#ict-robotics'); }
+      else if(location.hash === '#science'){ showPage('science', '#science'); }
+      else if(location.hash === '#english'){ showPage('english', '#english'); }
+      else if(location.hash === '#leadership'){ showPage('leadership', '#leadership'); }
+      else { showPage('home', location.hash || '#home'); }
+    });
+
+    if(location.hash === '#ict-robotics'){ showPage('ict-robotics', '#ict-robotics'); }
+    else if(location.hash === '#science'){ showPage('science', '#science'); }
+    else if(location.hash === '#english'){ showPage('english', '#english'); }
+    else if(location.hash === '#leadership'){ showPage('leadership', '#leadership'); }
+  </script>
+</body>
+</html>
